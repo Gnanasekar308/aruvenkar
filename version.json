@@ -1,12 +1,13 @@
 {
- "code": 24,
- "name": "3.3.1",
+ "code": 25,
+ "name": "3.4",
  "apk": "https://raw.githubusercontent.com/Gnanasekar308/aruvenkar/main/Aruvenkar.apk",
- "sha256": "c27714cf445c9ce01fc5f84adb790448ebbfb2d641917c85653d608a22ae9166",
+ "sha256": "744e189ba90285e2b5535b8c6285d83e4a50f8d16637378cfad08ebe0f5d01fb",
  "size": 246674,
  "date": "2026-12-15",
  "notes": [
-  "தானியங்கி புதுப்பிப்பு சோதனை",
+  "அமைப்பு எளிமை: Gemini key மட்டும் போதும், Groq விருப்பம், Pollinations நீக்கப்பட்டது",
+  "தானாகப் புதுப்பிக்கும்: ஆப்பை மூடியதும் புதிய பதிப்பு தானாக நிறுவும்",
   "முட்டை பொரியல் உட்பட 105 புதிய தமிழ் உணவுகள் — AI இல்லாமலே"
  ]
 }
