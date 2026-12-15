@@ -1,12 +1,12 @@
 {
- "code": 26,
- "name": "3.5",
+ "code": 27,
+ "name": "3.5.1",
  "apk": "https://raw.githubusercontent.com/Gnanasekar308/aruvenkar/main/Aruvenkar.apk",
- "sha256": "c08622e04d2273875c0cbb03634b2a81353943174626586e209955f5fc340386",
+ "sha256": "a951e8ac1d1517ec49a1da4e20d0f3b5f3e184610788d18f5bd99be23a7dbe0b",
  "size": 468465,
  "date": "2026-12-15",
  "notes": [
-  "Language: English, हिन्दी, മലയാളം, తెలుగు, ಕನ್ನಡ, Français, 日本語, 한국어",
-  "Settings-ல் மொழியை மாற்றலாம்"
+  "தானியங்கி புதுப்பிப்பு சரிசெய்யப்பட்டது",
+  "Language: English, हिन्दी, മലയാളം, తెలుగు, ಕನ್ನಡ, Français, 日本語, 한국어"
  ]
 }
