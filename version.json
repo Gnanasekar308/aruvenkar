@@ -1,12 +1,11 @@
 {
- "code": 27,
- "name": "3.5.1",
+ "code": 28,
+ "name": "3.5.2",
  "apk": "https://raw.githubusercontent.com/Gnanasekar308/aruvenkar/main/Aruvenkar.apk",
- "sha256": "a951e8ac1d1517ec49a1da4e20d0f3b5f3e184610788d18f5bd99be23a7dbe0b",
+ "sha256": "819db3fa784b74850f394ed056207478cd43ff1a0e87f36de06ada64f424872f",
  "size": 468465,
  "date": "2026-12-15",
  "notes": [
-  "தானியங்கி புதுப்பிப்பு சரிசெய்யப்பட்டது",
-  "Language: English, हिन्दी, മലയാളം, తెలుగు, ಕನ್ನಡ, Français, 日本語, 한국어"
+  "தானியங்கி புதுப்பிப்பு சோதனை"
  ]
 }
